@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# n8n workflow backups
+*.backup.json
+
+# API keys or config
+config.json
+.env
+
+# System files
+.DS_Store
